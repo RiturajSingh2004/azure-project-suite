@@ -45,6 +45,13 @@
      - Paired 10,000-permutation test: AI Search Free is ~9x faster on cross-partition hybrid RRF (`+2,190.7 ms`, $p < 0.0001$), with statistically equivalent ranking quality (`nDCG@5` delta `-1.47 pp`, $p = 0.1493$), while Cosmos Free offers 500x more free storage (`25 GB` vs `50 MB`) and co-located operational JSON state.
    - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**7 passed**).
    - **Diagrams:** Generated & visually verified 3 diagrams in [az-rag-agent/docs/diagrams/](az-rag-agent/docs/diagrams/) (`f3_cloud_icon_clusters`, `f3_bytebytego_flow`, `f3_multitool_sequence`).
+7. **F4 (`streamlab`) — 100% COMPLETE, Live-Verified on Redpanda + Delta Lake (`D:\`), & Diagrammed:**
+   - Plan & Report: [streamlab/plan.md](streamlab/plan.md), [streamlab/README.md](streamlab/README.md), [streamlab/docs/pipeline_report.md](streamlab/docs/pipeline_report.md).
+   - **Live Redpanda + Event-Time Stream Engine:** Replayed `576` validated `GatewayEvent` v1 records (`40` real live F1 Azure events + `500` multi-window/burst/OOO + `16` late + `20` duplicates) over live Docker Redpanda (`localhost:19092`, 3 route-keyed partitions); proved **per-partition 30s watermarks**, **mid-stream crash recovery** from `stream_state.json` (`30/30` duplicates caught, `0` double-counted), `26` 1m tumbling KPI windows (`gateway.kpis.1m`), `6` 5m sliding SLO alerts, and `16/16` late events routed to `gateway.events.late`.
+   - **Medallion Delta Lake on `D:\`:** Bronze (`576` partitioned) -> Silver ACID time-travel (`v0=444` -> `v3=556` unique) -> Gold (`26` KPI windows + `13` FinOps datasets + `556`-row `router_training_features.parquet` feeding **F5**).
+   - **Exact Stream-vs-Batch Reconciliation:** `540 == 540` on-time events (`0` drift) and `\$0.511522 == \$0.511522` (`\$0.000000` drift). Redpanda container torn down cleanly (`0` idle RAM).
+   - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**3 passed, 0 warnings**).
+   - **Diagrams:** Generated & visually verified 3 diagrams in [streamlab/docs/diagrams/](streamlab/docs/diagrams/) (`f4_cloud_icon_clusters`, `f4_bytebytego_flow`, `f4_streaming_pipeline`).
 
 ---
 
@@ -58,6 +65,6 @@
 
 ## Exact Next Steps (Resume Here in `d:\azure-project-suite`)
 
-1. **Start F4 (`streamlab`) — Local Streaming & Batch Lakehouse Primitives (Zero Cloud Cost, Strictly on `D:\`):**
-   - Replay real F1 `GatewayEvent` v1 events (`data/local/f1_azure_events_live.jsonl` + synthetic load) through **Redpanda / Kafka KRaft + Apache Flink** (`stream` Docker Compose profile) and **PySpark + Delta/Parquet** (`batch` profile — NEVER simultaneously on 16 GB RAM, with all volumes & outputs stored on `D:\`).
-   - Prove tumbling/sliding windowed latency & cost aggregation, late-data watermarks, checkpointing, and Parquet/Delta sinks, then generate F4's mandatory diagrams (Styles 2, 3, and Style 6 Data-Flow Pipeline).
+1. **Start F5 (`lakehouse-router-ds`) — Calibrated Cost-Sensitive LLM Routing Classifier + SHAP + Cost-Quality Pareto Frontier + Databricks Free Edition Export:**
+   - Consume F4's Gold Parquet (`streamlab/data/lakehouse/gold/router_training_features.parquet`) + structured prompt complexity benchmarks (`gsm8k`, `mbpp`, `sre_chat`, `rag_eval`).
+   - Train & compare **Logistic Regression vs. LightGBM vs. Embedding MLP**, apply **Platt / Isotonic probability calibration** (Brier score + ECE + reliability diagram), compute **SHAP feature importances**, derive the **cost-quality Pareto frontier** (optimizing `fast` vs `strong` routing thresholds), log experiments with **MLflow**, and export clean **Databricks Free Edition** notebooks + mandatory F5 diagrams.

@@ -39,3 +39,6 @@ Thumbs.db
 
 # Local ML/ONNX and package manager caches stored on D:\
 .cache/
+
+# F4 streamlab local Redpanda WAL, checkpoints, and Delta/Parquet outputs on D:\
+streamlab/data/

@@ -1,0 +1,31 @@
+[project]
+name = "streamlab"
+version = "0.1.0"
+description = "F4: Local Redpanda/Kafka + Event-Time Watermarks/Flink SQL + Delta Lake Medallion Lakehouse on D:\\"
+requires-python = ">=3.12"
+dependencies = [
+    "deltalake>=0.25.5",
+    "duckdb>=1.2.1",
+    "kafka-python-ng>=2.2.3",
+    "numpy>=2.2.4",
+    "pyarrow>=19.0.1",
+    "pydantic>=2.11.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+    "ruff>=0.11.5",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", ".."]

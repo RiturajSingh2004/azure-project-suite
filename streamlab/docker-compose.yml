@@ -1,0 +1,86 @@
+# Split-profile Docker Compose for 16 GB RAM & D:\ storage hygiene.
+# NEVER run 'stream' and 'batch' profiles simultaneously on a 16 GB host!
+#
+# Quickstart:
+#   Broker only (lightweight ~350 MB, used with native Python Flink-semantics + Delta Lake):
+#     docker compose --profile broker up -d
+#   Full Flink cluster (optional on hosts with >=10 GB free Docker disk):
+#     docker compose --profile stream up -d
+#   Spark batch container (optional, stop 'stream' first):
+#     docker compose --profile batch up -d
+
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.3.1
+    container_name: azsuite-redpanda
+    profiles: ["broker", "stream"]
+    command:
+      - redpanda
+      - start
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://localhost:19092
+      - --pandaproxy-addr internal://0.0.0.0:8082,external://0.0.0.0:18082
+      - --advertise-pandaproxy-addr internal://redpanda:8082,external://localhost:18082
+      - --smp 1
+      - --memory 512M
+      - --overprovisioned
+      - --reserve-memory 0M
+      - --node-id 0
+      - --check=false
+    ports:
+      - "19092:19092"
+      - "18082:18082"
+    volumes:
+      - ./data/redpanda:/var/lib/redpanda/data
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -E 'Healthy:.+true' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    mem_limit: 768m
+
+  flink-jobmanager:
+    image: flink:1.20-scala_2.12-java17
+    container_name: azsuite-flink-jm
+    profiles: ["stream"]
+    ports:
+      - "8085:8081"
+    command: jobmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: flink-jobmanager
+        state.backend.type: hashmap
+        execution.checkpointing.interval: 10000
+        state.checkpoints.dir: file:///opt/flink/checkpoints
+    volumes:
+      - ./flink:/opt/flink/sql:ro
+      - ./data/flink-checkpoints:/opt/flink/checkpoints
+    mem_limit: 1536m
+
+  flink-taskmanager:
+    image: flink:1.20-scala_2.12-java17
+    container_name: azsuite-flink-tm
+    profiles: ["stream"]
+    depends_on:
+      - flink-jobmanager
+    command: taskmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: flink-jobmanager
+        taskmanager.numberOfTaskSlots: 2
+        taskmanager.memory.process.size: 1280m
+    volumes:
+      - ./data/flink-checkpoints:/opt/flink/checkpoints
+    mem_limit: 1536m
+
+  spark-batch:
+    image: apache/spark-py:v3.4.0
+    container_name: azsuite-spark-batch
+    profiles: ["batch"]
+    command: ["sleep", "infinity"]
+    volumes:
+      - ./app:/opt/work/app:ro
+      - ./data:/opt/work/data
+    mem_limit: 2048m
