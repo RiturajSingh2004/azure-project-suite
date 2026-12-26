@@ -9,6 +9,20 @@ FastAPI (`uv`) LLM gateway targeting **Azure Container Apps (Consumption Free Gr
 
 See [plan.md](plan.md) for the full architecture and phases, and [../docs/azure-mcp-setup.md](../docs/azure-mcp-setup.md) to wire `@azure/mcp` + `microsoft-learn` MCP before cloud phases.
 
+## System Architecture Diagrams
+
+Generated programmatically via `scripts/generate_diagrams.py` (300-DPI PNG + vector SVG + Interactive HTML):
+
+- **Style 2 — Cloud Icon Clusters (Azure `rg-azsuite-free` Topology):** [PNG](docs/diagrams/f1_cloud_icon_clusters.png) · [SVG](docs/diagrams/f1_cloud_icon_clusters.svg) · [Interactive HTML](docs/diagrams/f1_cloud_icon_clusters.html)
+- **Style 3 — ByteByteGo Illustrated Icon Flow (Request & Telemetry Lifecycle):** [PNG](docs/diagrams/f1_bytebytego_flow.png) · [SVG](docs/diagrams/f1_bytebytego_flow.svg) · [Interactive HTML](docs/diagrams/f1_bytebytego_flow.html)
+- **Style 5 — Sequence Diagram (Live SSE Streaming, Keyless Safety F0 & OTel Trace):** [PNG](docs/diagrams/f1_sequence_lifecycle.png) · [SVG](docs/diagrams/f1_sequence_lifecycle.svg)
+
+![F1 Azure Cloud Icon Clusters](docs/diagrams/f1_cloud_icon_clusters.png)
+
+![F1 ByteByteGo Illustrated Flow](docs/diagrams/f1_bytebytego_flow.png)
+
+![F1 Sequence Lifecycle](docs/diagrams/f1_sequence_lifecycle.png)
+
 ## Quickstart (Local)
 
 ```powershell

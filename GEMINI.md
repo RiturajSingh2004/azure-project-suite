@@ -15,6 +15,11 @@ Hands-on Azure learning suite (**6 Free + 2 Paid** projects) targeting **AI Engi
 - **Probes:** Use `/livez` and `/readyz` on all HTTP services.
 - **Shared Event Contract:** Never break `shared/schemas/gateway_event.py` (`GatewayEvent` v1)—F1, F2, F4, F5, P1, and P2 all depend on it.
 - **Local Hardware Constraint:** Host has 16 GB RAM and `C:` is near full. Store Docker volumes, F4 Parquet/Delta data, and large caches on `D:\`, and never run Flink and PySpark containers simultaneously.
+- **Post-Project Architecture Diagrams (Mandatory on Completion of Every Project F1–F6, P1–P2):**
+  - Upon completing any Azure project, generate publication-grade, programmatically rendered diagrams (300-DPI PNG + SVG + optional Interactive HTML) using the `system-architecture-diagrams` skill (`diagram_kit.py`, never AI diffusion image generation) saved under `<project>/docs/diagrams/` with reproducible generator script(s), visually inspected, and linked in `<project>/README.md`:
+    1. **Style 2 — Cloud Icon Clusters** (Azure infrastructure topology, resource groups, RBAC/identities, free-tier guardrails)
+    2. **Style 3 — ByteByteGo Illustrated Icon Flow** (numbered `①..⑨` request, data, and control-plane lifecycle)
+    3. **Any additional suitable style** from the skill router (e.g., **Style 5 Sequence Diagram** for gateway/agent/auth request traces, **Style 7 ERD** for F2 Azure SQL schemas, **Style 6 Data-Flow Pipeline** for F4/F5/P1 streaming & lakehouse pipelines).
 
 ## Current State
 See [HANDOFF.md](HANDOFF.md) and [README.md](README.md) for current progress and next steps.
