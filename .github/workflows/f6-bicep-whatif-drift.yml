@@ -1,0 +1,73 @@
+name: F6 Bicep Lint, OIDC What-If & Weekly Drift Check
+
+on:
+  pull_request:
+    paths:
+      - "az-platform-iac/**"
+      - ".github/workflows/f6-bicep-whatif-drift.yml"
+  push:
+    branches: [main]
+    paths:
+      - "az-platform-iac/**"
+  schedule:
+    # Weekly drift check every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  bicep-validate-and-unit-tests:
+    name: Bicep Build/Lint & Ops Agent Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile & Lint Modular Bicep Templates
+        run: |
+          az bicep version
+          az bicep build --file az-platform-iac/infra/main.bicep
+          az bicep lint --file az-platform-iac/infra/main.bicep
+          az bicep build --file az-platform-iac/infra/policies/free_track_guardrails.bicep
+          az bicep lint --file az-platform-iac/infra/policies/free_track_guardrails.bicep
+
+      - name: Install uv & Run Read-Only Ops Agent Tests
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ruff & Pytest (az-platform-iac)
+        working-directory: az-platform-iac
+        run: |
+          uv sync
+          uv run ruff check .
+          uv run pytest -v
+
+  oidc-whatif-drift:
+    name: OIDC Read-Only What-If & Drift Check
+    needs: bicep-validate-and-unit-tests
+    runs-on: ubuntu-latest
+    # Runs automatically once AZURE_CI_CLIENT_ID is configured via scripts/setup_github_oidc.ps1
+    if: ${{ vars.AZURE_CI_CLIENT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Azure OIDC Login (Zero Stored Secrets — Read-Only CI Identity)
+        uses: azure/login@v3
+        with:
+          client-id: ${{ vars.AZURE_CI_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Preview Deployment & Detect Infrastructure Drift (What-If)
+        uses: azure/bicep-deploy@v2
+        with:
+          type: deployment
+          operation: whatIf
+          scope: resourceGroup
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+          resource-group-name: rg-azsuite-free
+          parameters-file: az-platform-iac/infra/parameters/free.bicepparam
+          validation-level: providerNoRbac

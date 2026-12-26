@@ -60,19 +60,27 @@
    - **Databricks Free Export Pack:** [f5_router_lakehouse_notebook.py](lakehouse-router-ds/databricks/f5_router_lakehouse_notebook.py), [lakeflow_medallion.sql](lakehouse-router-ds/databricks/lakeflow_medallion.sql), [sql_warehouse_queries.sql](lakehouse-router-ds/databricks/sql_warehouse_queries.sql).
    - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**2 passed**).
    - **Diagrams:** Generated & visually verified 3 diagrams in [lakehouse-router-ds/docs/diagrams/](lakehouse-router-ds/docs/diagrams/) (`f5_cloud_icon_clusters`, `f5_bytebytego_flow`, `f5_ml_pipeline`).
+9. **F6 (`az-platform-iac`) — 100% COMPLETE (ALL 6 FREE-TRACK PROJECTS F1–F6 FINISHED!), Live-Verified `what-if` & 8/8 Compliance Audit, & Diagrammed:**
+   - Plan & Docs: [az-platform-iac/plan.md](az-platform-iac/plan.md), [az-platform-iac/README.md](az-platform-iac/README.md), [az-platform-iac/docs/live_ops_audit_report.md](az-platform-iac/docs/live_ops_audit_report.md), [az-platform-iac/docs/adr-001-entra-pim-vs-oidc-approval.md](az-platform-iac/docs/adr-001-entra-pim-vs-oidc-approval.md), [az-platform-iac/docs/mcp-session-log.md](az-platform-iac/docs/mcp-session-log.md).
+   - **Modular Bicep (`Bicep CLI v0.50.24`):** `infra/main.bicep` (5 modules: `observability`, `security_identity`, `aca_environment`, `sql_free`, `rag_free`) + `infra/policies/free_track_guardrails.bicep` -> `az bicep build` & `az bicep lint` **0 errors, 0 warnings**; live `az deployment group what-if` on `rg-azsuite-free` **Succeeded** (`0` destructive deletes).
+   - **Zero-Secret GitHub OIDC & Weekly Drift:** `.github/workflows/f6-bicep-whatif-drift.yml` (`azure/login@v3` + `azure/bicep-deploy@v2` `providerNoRbac`), `scripts/setup_github_oidc.ps1`, and ADR-001 documenting \$0 OIDC approval gates vs paid Entra ID P2 PIM.
+   - **Read-Only Ops & Drift Compliance Auditor:** `uv run python -m ops_agent.auditor` audited all **12 live resources** in `rg-azsuite-free` -> **8/8 controls PASS (0 FAIL)** + inherited policies `sys.mfa-delete` & `sys.blockwesteurope` verified via `@azure/mcp`.
+   - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**10 passed**).
+   - **Diagrams:** Generated & visually verified 3 diagrams in [az-platform-iac/docs/diagrams/](az-platform-iac/docs/diagrams/) (`f6_cloud_icon_clusters`, `f6_bytebytego_flow`, `f6_oidc_whatif_sequence`).
 
 ---
 
-## Current Live Azure Inventory (`rg-azsuite-free` — \$0 Idle)
+## Current Live Azure Inventory (`rg-azsuite-free` — \$0 Idle, 8/8 Audit PASS)
 
 - Shared foundations (`eastus2`): `law-azsuite-free` (`0.1 GB/day`), `appi-azsuite-free`, `uami-llm-gateway`, `kv-azsuite-rs04`, `cae-azsuite-free`.
 - F2 Always-Free SQL (`centralus`): `sql-azsuite-cus-rs04` + `sqldb-azsuite-analyst` (`AutoPause`).
-- F3 Free Vector & Blob Stack: `stazsuiters04` (`eastus2`, `Standard_LRS`), `srch-azsuite-rs04` (`centralus`, `SKU=free`), `cosmos-azsuite-rs04` (`eastus2`, `enableFreeTier=true`, `400 RU/s`). Optional cleanup script: [az-rag-agent/scripts/cleanup_f3_resources.ps1](az-rag-agent/scripts/cleanup_f3_resources.ps1).
+- F3 Free Vector & Blob Stack: `stazsuiters04` (`eastus2`, `Standard_LRS`), `srch-azsuite-rs04` (`centralus`, `SKU=free`), `cosmos-azsuite-rs04` (`eastus2`, `enableFreeTier=true`, `400 RU/s`).
 
 ---
 
-## Exact Next Steps (Resume Here in `d:\azure-project-suite`)
+## Exact Next Steps (Paid Track — Strict `rg-azsuite-paid` Isolation)
 
-1. **Start F6 (`az-platform-iac`) — Final Free-Track Project: Bicep Platform IaC, GitHub Actions OIDC (`what-if`), Azure Policy Guardrails, Drift Detection, & Read-Only Ops Agent:**
-   - Codify F1–F3 Free-track infrastructure in modular **Bicep** (`infra/main.bicep` + modules for observability, security/KV, ACA, Azure SQL Free `AutoPause`, AI Search Free, Cosmos DB Free), validated with live `az bicep build` + live `az deployment group what-if` against `rg-azsuite-free`!
-   - Configure **GitHub Actions OIDC Federated Credential** workflow (`what-if` on PRs, zero stored Azure secrets) + **Azure Policy** free-tier/security guardrails + **weekly drift check** + **Read-Only Ops Agent** + Entra PIM ADR + mandatory F6 diagrams!
+All **6 Free-Track projects (F1–F6)** are 100% complete, live-verified, tested, diagrammed, and pushed!
+- **Optional Paid Track (requires explicit user go-ahead & bounded budget window):**
+  1. **P1 (`az-lakehouse-cloud`):** Event Hubs Standard (Kafka endpoint) → ADLS Gen2 → Azure Databricks Auto Loader / Unity Catalog + Azure Data Factory inside isolated `rg-azsuite-paid` (with bounded-session teardown script).
+  2. **P2 (`az-mlops-router-gpu`):** Private VNet + Private Link + ACR + AKS Workload Identity + GPU/vLLM + Azure ML serving F5's `calibrated_router.joblib` (`tau*=0.46`) with quantitative self-hosted vs. managed API break-even curve.

@@ -1,0 +1,26 @@
+[project]
+name = "az-platform-iac"
+version = "0.1.0"
+description = "F6: Modular Bicep IaC, GitHub OIDC what-if, Azure Policy Guardrails & Read-Only Ops/Drift Agent"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.11.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+    "ruff>=0.11.5",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
