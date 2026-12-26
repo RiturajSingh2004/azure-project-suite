@@ -1,0 +1,84 @@
+name: F1 Build & Push az-llm-gateway to GHCR
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "az-llm-gateway/**"
+      - "shared/**"
+      - ".github/workflows/f1-build-push.yml"
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: "Extra tag to publish (e.g. v1)"
+        required: false
+        default: "v1"
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  test-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.5.14"
+
+      - name: Run ruff & pytest
+        working-directory: az-llm-gateway
+        run: |
+          uv sync --frozen
+          uv run ruff check . ../shared
+          uv run pytest -v
+
+      - name: Build Docker image
+        run: |
+          IMAGE_LOWER="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/az-llm-gateway"
+          EXTRA_TAG="${{ inputs.image_tag || 'v1' }}"
+          echo "IMAGE_LOWER=${IMAGE_LOWER}" >> "$GITHUB_ENV"
+          echo "EXTRA_TAG=${EXTRA_TAG}" >> "$GITHUB_ENV"
+          docker build \
+            -f az-llm-gateway/Dockerfile \
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            --label "org.opencontainers.image.description=F1 FastAPI LLM Gateway on Azure Container Apps" \
+            -t "${IMAGE_LOWER}:${EXTRA_TAG}" \
+            -t "${IMAGE_LOWER}:sha-${GITHUB_SHA::7}" \
+            -t "${IMAGE_LOWER}:latest" \
+            .
+
+      - name: Smoke-test container locally in runner
+        run: |
+          docker run -d --name f1-smoke -p 8080:8080 -e LLM_PROVIDER=mock "${IMAGE_LOWER}:${EXTRA_TAG}"
+          for i in $(seq 1 15); do
+            if curl -sf http://127.0.0.1:8080/livez; then
+              echo ""
+              break
+            fi
+            sleep 1
+          done
+          curl -sf http://127.0.0.1:8080/readyz
+          echo ""
+          curl -sf -X POST http://127.0.0.1:8080/v1/chat \
+            -H "Content-Type: application/json" \
+            -d '{"prompt":"Hello from CI smoke test","route":"fast","dataset_tag":"ci_smoke"}'
+          echo ""
+          docker rm -f f1-smoke
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push image tags to GHCR
+        run: |
+          docker push "${IMAGE_LOWER}:${EXTRA_TAG}"
+          docker push "${IMAGE_LOWER}:sha-${GITHUB_SHA::7}"
+          docker push "${IMAGE_LOWER}:latest"

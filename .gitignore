@@ -1,0 +1,38 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.secret
+
+# Local data / scratch / logs
+*.db
+*.sqlite3
+*.parquet
+data/local/
+logs/
+tmp/
+
+# Azure / Bicep local outputs
+.azure/
+*.bicepparam.local
+
+# Docker / OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
