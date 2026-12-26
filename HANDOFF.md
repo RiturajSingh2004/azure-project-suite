@@ -32,19 +32,32 @@
      - Secrets in `kv-azsuite-rs04`: `azsql-admin-password`, `azsql-ro-password`.
      - Seeded 4 tables (`dbo.gateway_events` = 100 rows incl. 40 live F1 events, `dbo.model_pricing_catalog` = 7, `dbo.service_slos` = 2, `dbo.daily_cost_budgets` = 10); created least-privilege `sql_analyst_ro` (`db_datareader` ONLY) and proved DB-level `DELETE` is **DENIED**; verified live FastAPI `/readyz`, `/v1/ask` JOINs/CTEs, and custom MCP `ask_analyst` + `run_readonly_sql` injection block over TLS 1.2.
    - Generated & visually verified 3 diagrams in [az-sql-analyst/docs/diagrams/](az-sql-analyst/docs/diagrams/) (`f2_cloud_icon_clusters`, `f2_bytebytego_flow`, `f2_erd_schema`).
+6. **F3 (`az-rag-agent`) — 100% COMPLETE, Live-Verified 2-Way Vector Benchmark, Multi-Tool F2+F3 Agent, & Diagrammed:**
+   - Plan & Docs: [az-rag-agent/plan.md](az-rag-agent/plan.md), [az-rag-agent/README.md](az-rag-agent/README.md), [az-rag-agent/docs/mcp-session-log.md](az-rag-agent/docs/mcp-session-log.md).
+   - **Live Free-Tier Azure Stack (`rg-azsuite-free`):**
+     - Blob Storage `stazsuiters04` (`eastus2`, `Standard_LRS`, container `rag-corpus`, `azsuite_runbooks_v1.jsonl` 32.12 KB / 48 chunks).
+     - Azure AI Search Free `srch-azsuite-rs04` (`centralus`, `SKU=free`, 50 MB cap, `azsuite-rag-hnsw`, HNSW cosine + English Lucene BM25 + RRF, Entra RBAC + KV `search-api-key`).
+     - Cosmos DB NoSQL Free `cosmos-azsuite-rs04` (`eastus2`, `enableFreeTier=true`, 1,000 RU/s, 25 GB, `EnableNoSQLVectorSearch` + `EnableNoSQLFullTextSearch`, `ragdb/chunks` capped at `400 RU/s`, DiskANN + Full-Text BM25 + `ORDER BY RANK RRF`, KV `cosmos-key`).
+     - Zero-cost local 384-dim neural embeddings (`BAAI/bge-small-en-v1.5`, ONNX cached on `D:\azure-project-suite\.cache\fastembed`).
+   - **Live 36-Query 2-Way Benchmark ([az-rag-agent/evals/benchmark_report.md](az-rag-agent/evals/benchmark_report.md)):**
+     - `azure_search:hybrid_rrf`: **91.3% nDCG@5**, **83.3% R@5**, **98.1% MRR@5**, **281.1 ms p95**, **100% groundedness**.
+     - `cosmos_diskann:hybrid_rrf`: **89.8% nDCG@5**, **79.2% R@5**, **98.1% MRR@5**, **2,674.2 ms p95**, **20.86 RU** (`4.59 RU` pure DiskANN vector; identical `88.5%` vector-only nDCG@5 parity).
+     - Paired 10,000-permutation test: AI Search Free is ~9x faster on cross-partition hybrid RRF (`+2,190.7 ms`, $p < 0.0001$), with statistically equivalent ranking quality (`nDCG@5` delta `-1.47 pp`, $p = 0.1493$), while Cosmos Free offers 500x more free storage (`25 GB` vs `50 MB`) and co-located operational JSON state.
+   - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**7 passed**).
+   - **Diagrams:** Generated & visually verified 3 diagrams in [az-rag-agent/docs/diagrams/](az-rag-agent/docs/diagrams/) (`f3_cloud_icon_clusters`, `f3_bytebytego_flow`, `f3_multitool_sequence`).
 
 ---
 
 ## Current Live Azure Inventory (`rg-azsuite-free` — \$0 Idle)
 
 - Shared foundations (`eastus2`): `law-azsuite-free` (`0.1 GB/day`), `appi-azsuite-free`, `uami-llm-gateway`, `kv-azsuite-rs04`, `cae-azsuite-free`.
-- F2 Always-Free SQL (`centralus`): `sql-azsuite-cus-rs04` + `sqldb-azsuite-analyst` (`AutoPause`, auto-pauses when idle; kept live so **F3 `az-rag-agent`** can invoke F2's SQL MCP tool, or removable anytime via `az sql server firewall-rule delete` / `az sql db delete`).
+- F2 Always-Free SQL (`centralus`): `sql-azsuite-cus-rs04` + `sqldb-azsuite-analyst` (`AutoPause`).
+- F3 Free Vector & Blob Stack: `stazsuiters04` (`eastus2`, `Standard_LRS`), `srch-azsuite-rs04` (`centralus`, `SKU=free`), `cosmos-azsuite-rs04` (`eastus2`, `enableFreeTier=true`, `400 RU/s`). Optional cleanup script: [az-rag-agent/scripts/cleanup_f3_resources.ps1](az-rag-agent/scripts/cleanup_f3_resources.ps1).
 
 ---
 
 ## Exact Next Steps (Resume Here in `d:\azure-project-suite`)
 
-1. **Start F3 (`az-rag-agent`) — \$0 2-Way Vector Retrieval Benchmark + Multi-Tool Foundry/MCP Agent:**
-   - Provision **Azure AI Search Free** (`F0`, 50 MB cap, HNSW+BM25) + **Cosmos DB NoSQL Free** (1,000 RU/s, 25 GB, DiskANN+BM25) + Blob Storage in `rg-azsuite-free` (`eastus2`).
-   - Run a paired retrieval benchmark (Recall@k, MRR, nDCG@10, p95 latency, 10k bootstrap 95% CIs, paired significance test) across both backends using **Azure AI Evaluation SDK** metrics.
-   - Build a multi-tool agent that queries **both** F3's RAG index and **F2's custom `/mcp` SQL analyst** over Streamable HTTP, then generate F3's mandatory Style 2, Style 3, and suitable 3rd diagram.
+1. **Start F4 (`streamlab`) — Local Streaming & Batch Lakehouse Primitives (Zero Cloud Cost, Strictly on `D:\`):**
+   - Replay real F1 `GatewayEvent` v1 events (`data/local/f1_azure_events_live.jsonl` + synthetic load) through **Redpanda / Kafka KRaft + Apache Flink** (`stream` Docker Compose profile) and **PySpark + Delta/Parquet** (`batch` profile — NEVER simultaneously on 16 GB RAM, with all volumes & outputs stored on `D:\`).
+   - Prove tumbling/sliding windowed latency & cost aggregation, late-data watermarks, checkpointing, and Parquet/Delta sinks, then generate F4's mandatory diagrams (Styles 2, 3, and Style 6 Data-Flow Pipeline).

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "q01",
+    "archetype": "exact_code",
+    "query": "Which transient Azure SQL Serverless error codes 40613, 40197, and 40501 require exponential backoff retry?",
+    "relevant": {"sql-05": 2, "sql-04": 1}
+  },
+  {
+    "id": "q02",
+    "archetype": "exact_code",
+    "query": "What is the exact dailyQuotaGb limit configured on law-azsuite-free Log Analytics workspace?",
+    "relevant": {"obs-01": 2, "fin-08": 1}
+  },
+  {
+    "id": "q03",
+    "archetype": "exact_code",
+    "query": "How do you fix RegionDoesNotAllowProvisioning when creating an Azure SQL server in eastus2?",
+    "relevant": {"sql-06": 2, "sql-04": 1}
+  },
+  {
+    "id": "q04",
+    "archetype": "exact_code",
+    "query": "What does x-ms-request-charge measure in Cosmos DB vector queries and why is TOP N mandatory?",
+    "relevant": {"cos-05": 2, "cos-01": 1}
+  },
+  {
+    "id": "q05",
+    "archetype": "exact_code",
+    "query": "Which two capabilities EnableNoSQLVectorSearch and EnableNoSQLFullTextSearch must be enrolled on Cosmos DB?",
+    "relevant": {"cos-02": 2, "cos-04": 1}
+  },
+  {
+    "id": "q06",
+    "archetype": "exact_code",
+    "query": "What are the default HNSW m, efConstruction, and efSearch parameters in Azure AI Search?",
+    "relevant": {"srch-02": 2, "srch-03": 1}
+  },
+  {
+    "id": "q07",
+    "archetype": "exact_code",
+    "query": "What causes safety_verdict=error_bypass on Azure AI Content Safety F0 5 RPS?",
+    "relevant": {"gw-04": 2, "gw-05": 1}
+  },
+  {
+    "id": "q08",
+    "archetype": "exact_code",
+    "query": "Why must excludedPaths include /embedding/* in a Cosmos DB indexingPolicy?",
+    "relevant": {"cos-08": 2, "cos-02": 1}
+  },
+  {
+    "id": "q09",
+    "archetype": "exact_code",
+    "query": "What is the exact SQL syntax for ORDER BY RANK RRF with VectorDistance and FullTextScore in Cosmos DB?",
+    "relevant": {"cos-04": 2, "cos-02": 1}
+  },
+  {
+    "id": "q10",
+    "archetype": "exact_code",
+    "query": "Which Azure CLI flags guarantee AutoPause on Always-Free Azure SQL GP_S_Gen5_2?",
+    "relevant": {"sql-04": 2, "fin-08": 1}
+  },
+  {
+    "id": "q11",
+    "archetype": "exact_code",
+    "query": "What triggers HTTP 422 Unprocessable Entity for max_prompt_chars validation?",
+    "relevant": {"gw-06": 2, "gw-01": 1}
+  },
+  {
+    "id": "q12",
+    "archetype": "exact_code",
+    "query": "How do you inspect ContainerAppConsoleLogs_CL with parse_json(Log_s) using KQL?",
+    "relevant": {"obs-02": 2, "gw-01": 1}
+  },
+  {
+    "id": "q13",
+    "archetype": "semantic_paraphrase",
+    "query": "How do we detect repeated user questions for response caching without saving sensitive personal text in the warehouse?",
+    "relevant": {"fin-03": 2, "fin-01": 1}
+  },
+  {
+    "id": "q14",
+    "archetype": "semantic_paraphrase",
+    "query": "Why should health endpoints avoid running live database checks when Kubernetes or Container Apps polls process liveness?",
+    "relevant": {"gw-08": 2, "obs-03": 1}
+  },
+  {
+    "id": "q15",
+    "archetype": "semantic_paraphrase",
+    "query": "How can we prevent an attacker from erasing warehouse rows even if they manage to trick the Python query parser?",
+    "relevant": {"sql-03": 2, "sql-01": 1}
+  },
+  {
+    "id": "q16",
+    "archetype": "semantic_paraphrase",
+    "query": "What makes storing chat memory alongside vector arrays in a single document store advantageous over a separate search cluster?",
+    "relevant": {"cos-07": 2, "cos-06": 1}
+  },
+  {
+    "id": "q17",
+    "archetype": "semantic_paraphrase",
+    "query": "Why do we avoid paying for Azure Container Registry on the free learning track and where do our images live instead?",
+    "relevant": {"fin-05": 2, "fin-07": 1}
+  },
+  {
+    "id": "q18",
+    "archetype": "semantic_paraphrase",
+    "query": "How do we generate dense embeddings locally at zero dollar cost without filling up a cramped Windows system drive?",
+    "relevant": {"srch-05": 2, "obs-08": 1}
+  },
+  {
+    "id": "q19",
+    "archetype": "semantic_paraphrase",
+    "query": "How much cheaper is sending simple tasks to a lightweight model compared to a flagship reasoning model?",
+    "relevant": {"fin-02": 2, "fin-04": 1}
+  },
+  {
+    "id": "q20",
+    "archetype": "semantic_paraphrase",
+    "query": "Why aren't simple average accuracy numbers good enough on small 30-item AI benchmarks?",
+    "relevant": {"obs-05": 2, "sql-08": 1}
+  },
+  {
+    "id": "q21",
+    "archetype": "semantic_paraphrase",
+    "query": "When should you pick an exact brute-force vector scan versus a compressed graph index inside Cosmos DB?",
+    "relevant": {"cos-03": 2, "cos-05": 1}
+  },
+  {
+    "id": "q22",
+    "archetype": "semantic_paraphrase",
+    "query": "How do we make sure paid GPU experiments can be wiped cleanly without breaking free-tier infrastructure?",
+    "relevant": {"fin-07": 2, "fin-08": 1}
+  },
+  {
+    "id": "q23",
+    "archetype": "semantic_paraphrase",
+    "query": "What happens when a retired model API responds with plain text instead of a streaming completion chunk?",
+    "relevant": {"gw-07": 2, "fin-06": 1}
+  },
+  {
+    "id": "q24",
+    "archetype": "semantic_paraphrase",
+    "query": "Why shouldn't we launch both local streaming and Spark containers at the same time on a 16 GB laptop?",
+    "relevant": {"obs-08": 2, "srch-05": 1}
+  },
+  {
+    "id": "q25",
+    "archetype": "hybrid_sre",
+    "query": "Our fast route TTFT exceeded 180 ms in production; what SRE diagnostic steps and targets apply?",
+    "relevant": {"gw-01": 2, "obs-02": 1}
+  },
+  {
+    "id": "q26",
+    "archetype": "hybrid_sre",
+    "query": "Batch benchmark clients are getting HTTP 429 rate_limited errors from az-llm-gateway; how should we remediate?",
+    "relevant": {"gw-03": 2, "gw-04": 1}
+  },
+  {
+    "id": "q27",
+    "archetype": "hybrid_sre",
+    "query": "How does Azure AI Search Free 50 MB limit compare when deciding whether to enable Semantic Ranker vs native RRF?",
+    "relevant": {"srch-07": 2, "srch-01": 1, "srch-03": 1}
+  },
+  {
+    "id": "q28",
+    "archetype": "hybrid_sre",
+    "query": "How does F2 SQLGuard stop SQL injection and cap memory usage with TOP(N) and table allowlists?",
+    "relevant": {"sql-02": 2, "sql-01": 1}
+  },
+  {
+    "id": "q29",
+    "archetype": "hybrid_sre",
+    "query": "How does the F3 multi-tool agent combine live Azure SQL telemetry from F2 MCP with grounded RAG citations?",
+    "relevant": {"obs-07": 2, "sql-07": 1}
+  },
+  {
+    "id": "q30",
+    "archetype": "hybrid_sre",
+    "query": "Which Entra RBAC roles replace static admin keys for Azure AI Search and Azure AI Content Safety?",
+    "relevant": {"srch-06": 2, "gw-05": 2, "obs-04": 1}
+  },
+  {
+    "id": "q31",
+    "archetype": "hybrid_sre",
+    "query": "How do daily_cost_budgets alert thresholds protect eval runs like mbpp and gsm8k?",
+    "relevant": {"fin-04": 2, "fin-08": 1}
+  },
+  {
+    "id": "q32",
+    "archetype": "hybrid_sre",
+    "query": "How does pre-filtering with OData category filters work inside Azure AI Search vector queries?",
+    "relevant": {"srch-04": 2, "srch-03": 1}
+  },
+  {
+    "id": "q33",
+    "archetype": "hybrid_sre",
+    "query": "Why did Cosmos DB container creation choose /category as partition key and 400 RU/s throughput?",
+    "relevant": {"cos-06": 2, "cos-01": 2}
+  },
+  {
+    "id": "q34",
+    "archetype": "hybrid_sre",
+    "query": "What metrics separate retrieval ranking quality (nDCG, MRR) from answer groundedness and citation precision?",
+    "relevant": {"obs-06": 2, "obs-05": 1}
+  },
+  {
+    "id": "q35",
+    "archetype": "hybrid_sre",
+    "query": "What are the strong route TPOT target and fallback_used failover behavior on HTTP 502 timeouts?",
+    "relevant": {"gw-02": 2, "gw-07": 1}
+  },
+  {
+    "id": "q36",
+    "archetype": "hybrid_sre",
+    "query": "How does kv-azsuite-rs04 enforce RBAC-only secret rotation and zero hardcoded credentials?",
+    "relevant": {"obs-04": 2, "sql-03": 1}
+  }
+]

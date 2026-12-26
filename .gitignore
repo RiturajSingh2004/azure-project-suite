@@ -36,3 +36,6 @@ tmp/
 Thumbs.db
 .vscode/settings.json
 .idea/
+
+# Local ML/ONNX and package manager caches stored on D:\
+.cache/

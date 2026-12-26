@@ -1,0 +1,4537 @@
+{
+  "embedder_kind": "bge_small",
+  "results": {
+    "azure_search:bm25": {
+      "backend": "azure_search",
+      "mode": "bm25",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.7129629629629629,
+        0.6342592592592592,
+        0.7916666666666666
+      ],
+      "recall_at_5": [
+        0.7916666666666666,
+        0.7083333333333334,
+        0.875
+      ],
+      "mrr_at_5": [
+        0.9861111111111112,
+        0.9583333333333334,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.9041840666098478,
+        0.8757346098413019,
+        0.9312689496752872
+      ],
+      "latency_p50_ms": 250.34,
+      "latency_p95_ms": 290.92,
+      "latency_mean_ms": 280.36,
+      "ru_mean": null,
+      "ru_p95": null,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.8333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 0.9583,
+          "ndcg_at_5": 0.8501
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.875,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9427
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "sql-04",
+            "gw-03",
+            "sql-06",
+            "sql-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1250.88,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "sql-04",
+            "fin-07",
+            "gw-03",
+            "fin-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 291.43,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "sql-04",
+            "sql-07",
+            "sql-01",
+            "srch-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 251.78,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "sql-02",
+            "cos-04",
+            "cos-01",
+            "cos-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 250.1,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "cos-01",
+            "sql-06",
+            "cos-04",
+            "cos-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 249.51,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-01",
+            "srch-06",
+            "srch-03",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 250.9,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "srch-01",
+            "gw-05",
+            "obs-06",
+            "srch-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 253.51,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-01",
+            "cos-04",
+            "cos-05",
+            "cos-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.26,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "cos-01",
+            "srch-03",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.88,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "srch-01",
+            "srch-07",
+            "obs-07",
+            "fin-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.93,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "sql-07",
+            "obs-01",
+            "gw-03",
+            "cos-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 248.16,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "gw-01",
+            "sql-06",
+            "sql-03",
+            "sql-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 250.1,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "sql-08",
+            "gw-07",
+            "gw-04",
+            "gw-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 250.41,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "obs-07",
+            "fin-05",
+            "fin-08",
+            "sql-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 250.68,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "sql-03",
+            "cos-04",
+            "sql-02",
+            "gw-05",
+            "cos-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 250.55,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-07",
+            "srch-06",
+            "cos-08",
+            "cos-03",
+            "srch-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 251.26,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "sql-04",
+            "srch-01",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 251.01,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "obs-08",
+            "cos-08",
+            "fin-08",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 251.1,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "fin-06",
+            "gw-02",
+            "sql-08",
+            "obs-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.72,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "obs-05",
+            "sql-08",
+            "srch-01",
+            "srch-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6590018048024133,
+          "latency_ms": 250.24,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-01",
+            "cos-08",
+            "cos-04",
+            "cos-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 250.2,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "srch-01",
+            "fin-05",
+            "srch-07",
+            "cos-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 290.75,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-07",
+            "sql-06",
+            "gw-02",
+            "fin-02",
+            "sql-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.01,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "gw-07",
+            "gw-02",
+            "fin-05",
+            "obs-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 250.51,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-02",
+            "fin-02",
+            "cos-05",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 249.57,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-01",
+            "fin-06",
+            "sql-07",
+            "gw-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 251.05,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-07",
+            "srch-01",
+            "srch-03",
+            "sql-04",
+            "srch-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 252.13,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-02",
+            "sql-01",
+            "sql-08",
+            "sql-04",
+            "cos-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 250.35,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "obs-06",
+            "obs-02",
+            "sql-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 250.78,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-04",
+            "gw-05",
+            "srch-01",
+            "obs-04"
+          ],
+          "recall_at_3": 0.6666666666666666,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9061827879747687,
+          "latency_ms": 249.44,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "fin-08",
+            "obs-05",
+            "sql-08",
+            "gw-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 251.62,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "srch-01",
+            "srch-06",
+            "cos-06",
+            "obs-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 250.34,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-01",
+            "cos-06",
+            "cos-05",
+            "obs-04",
+            "cos-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 249.87,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "cos-04",
+            "obs-05",
+            "srch-03",
+            "cos-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 249.62,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "gw-01",
+            "gw-07",
+            "fin-02",
+            "sql-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 248.36,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "sql-03",
+            "srch-06",
+            "fin-07",
+            "obs-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 248.95,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    },
+    "azure_search:vector": {
+      "backend": "azure_search",
+      "mode": "vector",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.6805555555555556,
+        0.5972222222222222,
+        0.7638888888888888
+      ],
+      "recall_at_5": [
+        0.7916666666666666,
+        0.6944444444444444,
+        0.875
+      ],
+      "mrr_at_5": [
+        0.9583333333333334,
+        0.8888888888888888,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.8847363379120905,
+        0.8174730135847226,
+        0.9326735062620521
+      ],
+      "latency_p50_ms": 262.87,
+      "latency_p95_ms": 279.25,
+      "latency_mean_ms": 265.59,
+      "ru_mean": null,
+      "ru_p95": null,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.8333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9259
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.625,
+          "mrr_at_5": 0.875,
+          "ndcg_at_5": 0.7751
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.9167,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9532
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "sql-04",
+            "gw-04",
+            "sql-06",
+            "sql-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 271.19,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "gw-03",
+            "fin-08",
+            "sql-06",
+            "cos-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 263.55,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "srch-05",
+            "sql-05",
+            "sql-03",
+            "obs-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 264.57,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "cos-03",
+            "cos-08",
+            "cos-02",
+            "cos-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 264.43,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "cos-07",
+            "sql-06",
+            "cos-04",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 264.07,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-04",
+            "srch-03",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 317.9,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "gw-05",
+            "srch-01",
+            "sql-05",
+            "gw-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 262.17,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-02",
+            "cos-07",
+            "srch-05",
+            "cos-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 262.98,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "cos-02",
+            "cos-03",
+            "cos-08",
+            "srch-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 260.95,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "sql-06",
+            "srch-01",
+            "sql-05",
+            "obs-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 261.5,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "fin-03",
+            "gw-03",
+            "cos-05",
+            "sql-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 263.18,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "srch-08",
+            "cos-02",
+            "sql-01",
+            "sql-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 262.77,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "srch-03",
+            "obs-06",
+            "srch-07",
+            "srch-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 262.9,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "obs-02",
+            "obs-07",
+            "obs-03",
+            "gw-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 261.09,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "sql-03",
+            "cos-08",
+            "sql-02",
+            "sql-01",
+            "sql-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 262.8,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-02",
+            "cos-08",
+            "srch-03",
+            "srch-04"
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "latency_ms": 263.61,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "srch-01",
+            "fin-08",
+            "obs-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 263.63,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "cos-08",
+            "fin-05",
+            "cos-03",
+            "obs-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 262.46,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "fin-05",
+            "sql-08",
+            "srch-07",
+            "srch-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 260.27,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-05",
+            "srch-07",
+            "gw-04",
+            "srch-02",
+            "cos-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 260.35,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-02",
+            "cos-08",
+            "cos-04",
+            "srch-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 265.42,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "srch-01",
+            "fin-05",
+            "srch-08",
+            "fin-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 259.96,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-08",
+            "gw-07",
+            "gw-04",
+            "obs-06",
+            "gw-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.52129602861432,
+          "latency_ms": 261.12,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "cos-06",
+            "srch-08",
+            "gw-02",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 261.88,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-07",
+            "gw-02",
+            "cos-05",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 303.41,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-01",
+            "gw-04",
+            "gw-02",
+            "fin-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 262.58,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-07",
+            "srch-03",
+            "srch-01",
+            "cos-04",
+            "srch-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 264.0,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-02",
+            "sql-01",
+            "sql-07",
+            "sql-03",
+            "sql-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 263.96,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "srch-08",
+            "obs-02",
+            "gw-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 263.51,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-05",
+            "obs-04",
+            "sql-03",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 262.83,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "fin-08",
+            "obs-01",
+            "gw-03",
+            "obs-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 260.2,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "cos-07",
+            "srch-02",
+            "cos-02",
+            "srch-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 264.72,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-06",
+            "cos-01",
+            "cos-02",
+            "srch-08",
+            "cos-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 264.7,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "srch-07",
+            "srch-03",
+            "cos-04",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 261.76,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "gw-01",
+            "gw-03",
+            "gw-07",
+            "fin-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 262.28,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "gw-05",
+            "srch-06",
+            "sql-03",
+            "gw-06"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 262.46,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    },
+    "azure_search:hybrid_rrf": {
+      "backend": "azure_search",
+      "mode": "hybrid_rrf",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.7361111111111112,
+        0.6527777777777778,
+        0.8194444444444444
+      ],
+      "recall_at_5": [
+        0.8333333333333334,
+        0.75,
+        0.9027777777777778
+      ],
+      "mrr_at_5": [
+        0.9814814814814814,
+        0.9444444444444444,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.9125277384388212,
+        0.8727437870410816,
+        0.944177227834746
+      ],
+      "latency_p50_ms": 268.15,
+      "latency_p95_ms": 281.09,
+      "latency_mean_ms": 270.64,
+      "ru_mean": null,
+      "ru_p95": null,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.7917,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9114
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.75,
+          "mrr_at_5": 0.9444,
+          "ndcg_at_5": 0.8569
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.9583,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9693
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "sql-04",
+            "sql-06",
+            "gw-03",
+            "gw-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 269.7,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "gw-03",
+            "fin-08",
+            "sql-04",
+            "fin-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 265.25,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "sql-05",
+            "sql-01",
+            "obs-07",
+            "cos-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 265.62,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "cos-03",
+            "cos-04",
+            "cos-01",
+            "sql-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 268.03,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "sql-06",
+            "cos-07",
+            "cos-01",
+            "cos-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 266.01,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-04",
+            "srch-03",
+            "srch-01",
+            "srch-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 266.9,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "gw-05",
+            "srch-01",
+            "gw-06",
+            "obs-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 267.79,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-02",
+            "cos-04",
+            "cos-07",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 308.36,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "srch-03",
+            "srch-07",
+            "cos-03",
+            "cos-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 269.53,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "srch-01",
+            "sql-06",
+            "fin-05",
+            "cos-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 268.45,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "gw-03",
+            "sql-01",
+            "gw-05",
+            "fin-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 266.91,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "sql-03",
+            "cos-02",
+            "sql-07",
+            "sql-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 267.71,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "gw-04",
+            "cos-04",
+            "srch-07",
+            "sql-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 270.89,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "obs-07",
+            "obs-03",
+            "sql-03",
+            "obs-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 267.64,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "sql-03",
+            "sql-02",
+            "cos-08",
+            "fin-03",
+            "sql-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 267.72,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-08",
+            "cos-07",
+            "srch-03",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.41311732856427996,
+          "latency_ms": 269.52,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "srch-01",
+            "sql-04",
+            "obs-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 271.12,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "cos-08",
+            "obs-08",
+            "fin-05",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 267.85,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "sql-08",
+            "fin-05",
+            "fin-06",
+            "gw-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 267.2,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-05",
+            "srch-05",
+            "srch-07",
+            "srch-02",
+            "sql-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 266.79,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-08",
+            "cos-04",
+            "srch-02",
+            "cos-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 269.46,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "srch-01",
+            "fin-05",
+            "cos-01",
+            "fin-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 268.28,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-07",
+            "srch-08",
+            "gw-02",
+            "fin-06",
+            "gw-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 267.44,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "gw-07",
+            "gw-02",
+            "cos-06",
+            "sql-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 267.03,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-02",
+            "gw-07",
+            "cos-05",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 270.49,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-01",
+            "gw-04",
+            "fin-06",
+            "gw-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 271.48,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-07",
+            "srch-01",
+            "srch-03",
+            "cos-04",
+            "srch-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 311.84,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-02",
+            "sql-01",
+            "sql-07",
+            "sql-08",
+            "sql-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 269.83,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "obs-02",
+            "srch-08",
+            "sql-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 272.0,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-05",
+            "obs-04",
+            "gw-04",
+            "sql-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 269.44,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "fin-08",
+            "gw-03",
+            "fin-02",
+            "obs-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 266.91,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "srch-01",
+            "cos-06",
+            "srch-02",
+            "srch-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 270.4,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-01",
+            "cos-06",
+            "cos-05",
+            "cos-02",
+            "cos-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 265.77,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "cos-04",
+            "srch-03",
+            "obs-05",
+            "cos-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 265.92,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "gw-01",
+            "gw-07",
+            "gw-03",
+            "fin-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 268.65,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "sql-03",
+            "srch-06",
+            "gw-05",
+            "fin-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 269.22,
+          "ru_charge": null,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    },
+    "cosmos_diskann:bm25": {
+      "backend": "cosmos_diskann",
+      "mode": "bm25",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.6944444444444444,
+        0.5972222222222222,
+        0.7916666666666666
+      ],
+      "recall_at_5": [
+        0.7870370370370371,
+        0.7037037037037037,
+        0.8703703703703703
+      ],
+      "mrr_at_5": [
+        0.9398148148148147,
+        0.8634259259259259,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.8527023298740181,
+        0.7845922785399726,
+        0.911985772095967
+      ],
+      "latency_p50_ms": 1940.82,
+      "latency_p95_ms": 2078.39,
+      "latency_mean_ms": 2011.38,
+      "ru_mean": 19.89,
+      "ru_p95": 20.18,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.875,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9424
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 0.8194,
+          "ndcg_at_5": 0.7657
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.8194,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.85
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "srch-03",
+            "gw-08",
+            "sql-06",
+            "sql-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 4073.39,
+          "ru_charge": 20.0,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "fin-08",
+            "obs-02",
+            "gw-03",
+            "fin-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1989.18,
+          "ru_charge": 20.28,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "sql-04",
+            "cos-02",
+            "obs-07",
+            "gw-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1942.0,
+          "ru_charge": 20.0,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "cos-04",
+            "cos-03",
+            "cos-08",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1942.47,
+          "ru_charge": 20.11,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "cos-08",
+            "cos-07",
+            "cos-01",
+            "cos-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 1940.78,
+          "ru_charge": 19.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-04",
+            "srch-03",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 1941.87,
+          "ru_charge": 20.01,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "gw-05",
+            "obs-02",
+            "cos-04",
+            "cos-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1943.02,
+          "ru_charge": 20.2,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-02",
+            "cos-05",
+            "cos-04",
+            "cos-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1941.04,
+          "ru_charge": 18.15,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "srch-03",
+            "obs-07",
+            "cos-05",
+            "cos-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1941.31,
+          "ru_charge": 20.09,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "fin-08",
+            "obs-01",
+            "obs-07",
+            "sql-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1937.92,
+          "ru_charge": 20.03,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "obs-01",
+            "gw-05",
+            "gw-07",
+            "gw-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1939.66,
+          "ru_charge": 18.34,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "gw-01",
+            "obs-01",
+            "fin-08",
+            "sql-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1938.68,
+          "ru_charge": 18.33,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "obs-08",
+            "srch-05",
+            "gw-05",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2241.57,
+          "ru_charge": 19.96,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "sql-04",
+            "sql-07",
+            "sql-03",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1939.48,
+          "ru_charge": 19.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "cos-01",
+            "gw-06",
+            "sql-03",
+            "cos-02"
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.35583989829307827,
+          "latency_ms": 1937.14,
+          "ru_charge": 19.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-08",
+            "gw-06",
+            "cos-07",
+            "cos-05",
+            "srch-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.41311732856427996,
+          "latency_ms": 1941.25,
+          "ru_charge": 19.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "srch-05",
+            "srch-07",
+            "cos-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1941.11,
+          "ru_charge": 20.12,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "cos-04",
+            "cos-07",
+            "cos-08",
+            "fin-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1940.72,
+          "ru_charge": 19.96,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "gw-08",
+            "gw-02",
+            "obs-08",
+            "fin-06"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1936.85,
+          "ru_charge": 19.96,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-08",
+            "srch-05",
+            "srch-02",
+            "obs-05",
+            "sql-08"
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.4623836304746291,
+          "latency_ms": 1937.38,
+          "ru_charge": 19.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-05",
+            "sql-08",
+            "srch-04",
+            "srch-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2023.99,
+          "ru_charge": 20.17,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "fin-05",
+            "gw-07",
+            "srch-05",
+            "cos-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1938.24,
+          "ru_charge": 19.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-07",
+            "fin-06",
+            "gw-02",
+            "obs-08",
+            "cos-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1938.12,
+          "ru_charge": 19.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "gw-07",
+            "cos-02",
+            "srch-06",
+            "cos-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1935.6,
+          "ru_charge": 19.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-02",
+            "fin-02",
+            "obs-05",
+            "fin-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1939.9,
+          "ru_charge": 19.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-04",
+            "gw-05",
+            "sql-05",
+            "obs-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1940.51,
+          "ru_charge": 20.08,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-01",
+            "sql-04",
+            "srch-05",
+            "obs-01",
+            "obs-07"
+          ],
+          "recall_at_3": 0.3333333333333333,
+          "recall_at_5": 0.3333333333333333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.24207625393180188,
+          "latency_ms": 1941.35,
+          "ru_charge": 20.03,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-01",
+            "sql-02",
+            "sql-07",
+            "sql-03",
+            "obs-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7967075809905066,
+          "latency_ms": 1936.89,
+          "ru_charge": 19.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "obs-02",
+            "sql-03",
+            "cos-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1942.09,
+          "ru_charge": 20.11,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-05",
+            "sql-03",
+            "obs-04",
+            "gw-06"
+          ],
+          "recall_at_3": 0.6666666666666666,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9871451602176229,
+          "latency_ms": 1938.95,
+          "ru_charge": 20.0,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "gw-03",
+            "fin-08",
+            "gw-08",
+            "obs-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 1940.87,
+          "ru_charge": 20.16,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "cos-04",
+            "cos-06",
+            "obs-02",
+            "gw-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1942.0,
+          "ru_charge": 20.1,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-06",
+            "cos-02",
+            "cos-03",
+            "cos-04",
+            "cos-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131471927654584,
+          "latency_ms": 1939.02,
+          "ru_charge": 19.99,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "obs-05",
+            "srch-03",
+            "cos-04",
+            "obs-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1943.33,
+          "ru_charge": 19.96,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "fin-01",
+            "gw-01",
+            "gw-07",
+            "fin-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 1939.93,
+          "ru_charge": 19.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "sql-03",
+            "gw-05",
+            "srch-06",
+            "fin-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 1942.2,
+          "ru_charge": 20.16,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    },
+    "cosmos_diskann:vector": {
+      "backend": "cosmos_diskann",
+      "mode": "vector",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.6805555555555556,
+        0.5972222222222222,
+        0.7638888888888888
+      ],
+      "recall_at_5": [
+        0.7916666666666666,
+        0.6944444444444444,
+        0.875
+      ],
+      "mrr_at_5": [
+        0.9583333333333334,
+        0.8888888888888888,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.8847363379120905,
+        0.8174730135847226,
+        0.9326735062620521
+      ],
+      "latency_p50_ms": 979.37,
+      "latency_p95_ms": 985.53,
+      "latency_mean_ms": 986.28,
+      "ru_mean": 4.59,
+      "ru_p95": 4.59,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.8333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9259
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.625,
+          "mrr_at_5": 0.875,
+          "ndcg_at_5": 0.7751
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.9167,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9532
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "sql-04",
+            "gw-04",
+            "sql-06",
+            "sql-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 978.17,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "gw-03",
+            "fin-08",
+            "sql-06",
+            "cos-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 979.36,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "srch-05",
+            "sql-05",
+            "sql-03",
+            "obs-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 981.87,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "cos-03",
+            "cos-08",
+            "cos-02",
+            "cos-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 979.42,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "cos-07",
+            "sql-06",
+            "cos-04",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 985.16,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-04",
+            "srch-03",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 981.68,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "gw-05",
+            "srch-01",
+            "sql-05",
+            "gw-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 977.87,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-02",
+            "cos-07",
+            "srch-05",
+            "cos-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 980.71,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "cos-02",
+            "cos-03",
+            "cos-08",
+            "srch-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 979.32,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "sql-06",
+            "srch-01",
+            "sql-05",
+            "obs-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 978.71,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "fin-03",
+            "gw-03",
+            "cos-05",
+            "sql-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 978.96,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "srch-08",
+            "cos-02",
+            "sql-01",
+            "sql-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 979.37,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "srch-03",
+            "obs-06",
+            "srch-07",
+            "srch-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 981.81,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "obs-02",
+            "obs-07",
+            "obs-03",
+            "gw-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 978.65,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "sql-03",
+            "cos-08",
+            "sql-02",
+            "sql-01",
+            "sql-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 981.29,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-02",
+            "cos-08",
+            "srch-03",
+            "srch-04"
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "latency_ms": 981.5,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "srch-01",
+            "fin-08",
+            "obs-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 978.13,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "cos-08",
+            "fin-05",
+            "cos-03",
+            "obs-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 979.71,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "fin-05",
+            "sql-08",
+            "srch-07",
+            "srch-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 980.05,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-05",
+            "srch-07",
+            "gw-04",
+            "srch-02",
+            "cos-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 1218.92,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-02",
+            "cos-08",
+            "cos-04",
+            "srch-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 982.82,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "srch-01",
+            "fin-05",
+            "srch-08",
+            "fin-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 982.55,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-08",
+            "gw-07",
+            "gw-04",
+            "obs-06",
+            "gw-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.52129602861432,
+          "latency_ms": 976.69,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "cos-06",
+            "srch-08",
+            "gw-02",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 980.73,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-07",
+            "gw-02",
+            "cos-05",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 974.74,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-01",
+            "gw-04",
+            "gw-02",
+            "fin-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 977.06,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-07",
+            "srch-03",
+            "srch-01",
+            "cos-04",
+            "srch-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 986.65,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-02",
+            "sql-01",
+            "sql-07",
+            "sql-03",
+            "sql-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 977.03,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "srch-08",
+            "obs-02",
+            "gw-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 980.67,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-05",
+            "obs-04",
+            "sql-03",
+            "srch-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 976.72,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "fin-08",
+            "obs-01",
+            "gw-03",
+            "obs-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 978.85,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "cos-07",
+            "srch-02",
+            "cos-02",
+            "srch-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 974.81,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-06",
+            "cos-01",
+            "cos-02",
+            "srch-08",
+            "cos-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 979.12,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "srch-07",
+            "srch-03",
+            "cos-04",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9327783893101107,
+          "latency_ms": 978.45,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "gw-01",
+            "gw-03",
+            "gw-07",
+            "fin-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 979.57,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "gw-05",
+            "srch-06",
+            "sql-03",
+            "gw-06"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 978.83,
+          "ru_charge": 4.59,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    },
+    "cosmos_diskann:hybrid_rrf": {
+      "backend": "cosmos_diskann",
+      "mode": "hybrid_rrf",
+      "n_queries": 36,
+      "recall_at_3": [
+        0.7129629629629629,
+        0.6342592592592592,
+        0.7916666666666666
+      ],
+      "recall_at_5": [
+        0.7916666666666666,
+        0.7083333333333334,
+        0.875
+      ],
+      "mrr_at_5": [
+        0.9814814814814814,
+        0.9444444444444444,
+        1.0
+      ],
+      "ndcg_at_5": [
+        0.8977976821039646,
+        0.8574925638343184,
+        0.9309596260802097
+      ],
+      "latency_p50_ms": 2438.4,
+      "latency_p95_ms": 2674.15,
+      "latency_mean_ms": 2461.35,
+      "ru_mean": 20.86,
+      "ru_p95": 21.15,
+      "groundedness_mean": 1.0,
+      "citation_precision_mean": 1.0,
+      "by_archetype": {
+        "exact_code": {
+          "recall_at_5": 0.7917,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9154
+        },
+        "semantic_paraphrase": {
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 0.9444,
+          "ndcg_at_5": 0.8405
+        },
+        "hybrid_sre": {
+          "recall_at_5": 0.9167,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9375
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-05",
+            "sql-04",
+            "sql-06",
+            "gw-04",
+            "gw-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2446.66,
+          "ru_charge": 20.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q02",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-01",
+            "fin-08",
+            "gw-03",
+            "obs-02",
+            "sql-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2496.09,
+          "ru_charge": 21.25,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q03",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-06",
+            "obs-07",
+            "cos-02",
+            "sql-03",
+            "sql-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2439.08,
+          "ru_charge": 20.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q04",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-05",
+            "cos-03",
+            "cos-04",
+            "cos-08",
+            "srch-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2441.69,
+          "ru_charge": 21.09,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q05",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-02",
+            "cos-07",
+            "sql-06",
+            "cos-04",
+            "cos-01"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 2438.24,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q06",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "srch-02",
+            "srch-04",
+            "srch-03",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 2446.4,
+          "ru_charge": 20.99,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q07",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-04",
+            "gw-05",
+            "gw-06",
+            "srch-01",
+            "obs-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2455.45,
+          "ru_charge": 21.18,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q08",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-08",
+            "cos-02",
+            "cos-07",
+            "cos-04",
+            "cos-05"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2438.24,
+          "ru_charge": 19.13,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q09",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "cos-04",
+            "srch-03",
+            "cos-05",
+            "srch-07",
+            "cos-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2442.22,
+          "ru_charge": 21.06,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q10",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "sql-04",
+            "sql-06",
+            "srch-01",
+            "fin-08",
+            "obs-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 2440.18,
+          "ru_charge": 21.01,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q11",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "gw-06",
+            "gw-03",
+            "gw-05",
+            "gw-04",
+            "gw-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2435.16,
+          "ru_charge": 19.32,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q12",
+          "archetype": "exact_code",
+          "ranked_ids": [
+            "obs-02",
+            "sql-07",
+            "sql-06",
+            "obs-04",
+            "obs-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2440.29,
+          "ru_charge": 19.31,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q13",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-03",
+            "srch-05",
+            "obs-06",
+            "obs-07",
+            "sql-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2430.47,
+          "ru_charge": 20.94,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q14",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-08",
+            "sql-03",
+            "obs-07",
+            "obs-02",
+            "sql-04"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2439.35,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q15",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "sql-03",
+            "fin-03",
+            "sql-02",
+            "gw-06",
+            "cos-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2438.11,
+          "ru_charge": 20.93,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q16",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-08",
+            "cos-03",
+            "cos-07",
+            "srch-03",
+            "cos-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.41311732856427996,
+          "latency_ms": 2436.26,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q17",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-05",
+            "fin-07",
+            "fin-08",
+            "srch-01",
+            "obs-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2437.03,
+          "ru_charge": 21.1,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q18",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "srch-05",
+            "cos-08",
+            "cos-03",
+            "fin-02",
+            "fin-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2438.57,
+          "ru_charge": 20.94,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q19",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-02",
+            "sql-08",
+            "gw-08",
+            "obs-07",
+            "obs-05"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2435.55,
+          "ru_charge": 20.93,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q20",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-05",
+            "srch-02",
+            "srch-05",
+            "sql-08",
+            "obs-06"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 2437.58,
+          "ru_charge": 20.93,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q21",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "cos-03",
+            "cos-05",
+            "cos-08",
+            "cos-04",
+            "srch-03"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2436.13,
+          "ru_charge": 21.14,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q22",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "fin-07",
+            "fin-05",
+            "srch-05",
+            "obs-06",
+            "obs-08"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2429.17,
+          "ru_charge": 20.93,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q23",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "gw-07",
+            "gw-02",
+            "gw-04",
+            "fin-06",
+            "obs-06"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 2431.67,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q24",
+          "archetype": "semantic_paraphrase",
+          "ranked_ids": [
+            "obs-08",
+            "gw-07",
+            "cos-06",
+            "srch-08",
+            "cos-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2673.69,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q25",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-01",
+            "gw-02",
+            "obs-05",
+            "fin-02",
+            "gw-07"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2431.64,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q26",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-03",
+            "gw-04",
+            "sql-05",
+            "gw-05",
+            "obs-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2675.54,
+          "ru_charge": 21.06,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q27",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-01",
+            "srch-07",
+            "srch-05",
+            "srch-03",
+            "cos-07"
+          ],
+          "recall_at_3": 0.6666666666666666,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.804532155482531,
+          "latency_ms": 2677.78,
+          "ru_charge": 21.0,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q28",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "sql-02",
+            "sql-01",
+            "sql-07",
+            "sql-03",
+            "sql-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2435.29,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q29",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-07",
+            "sql-07",
+            "obs-02",
+            "cos-07",
+            "cos-06"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2433.14,
+          "ru_charge": 21.09,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q30",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-06",
+            "gw-05",
+            "obs-04",
+            "sql-03",
+            "srch-02"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2515.05,
+          "ru_charge": 20.98,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q31",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "fin-04",
+            "fin-08",
+            "gw-03",
+            "obs-07",
+            "obs-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 2440.7,
+          "ru_charge": 21.14,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q32",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "srch-04",
+            "cos-07",
+            "cos-06",
+            "cos-04",
+            "obs-02"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8262346571285599,
+          "latency_ms": 2433.63,
+          "ru_charge": 21.08,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q33",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "cos-06",
+            "cos-02",
+            "cos-01",
+            "cos-03",
+            "cos-04"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197207891481876,
+          "latency_ms": 2433.8,
+          "ru_charge": 20.97,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q34",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-06",
+            "srch-03",
+            "obs-05",
+            "cos-04",
+            "srch-08"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 2429.85,
+          "ru_charge": 20.94,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q35",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "gw-02",
+            "gw-01",
+            "fin-01",
+            "gw-07",
+            "gw-03"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.944847956559586,
+          "latency_ms": 2439.52,
+          "ru_charge": 20.95,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        },
+        {
+          "id": "q36",
+          "archetype": "hybrid_sre",
+          "ranked_ids": [
+            "obs-04",
+            "gw-05",
+            "sql-03",
+            "srch-06",
+            "gw-01"
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9639404333166532,
+          "latency_ms": 2439.53,
+          "ru_charge": 21.14,
+          "groundedness": 1.0,
+          "citation_precision": 1.0
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "label": "`azure_search`: hybrid_rrf vs bm25",
+      "metric": "ndcg_at_5",
+      "stats": {
+        "mean_diff": 0.008343671828973316,
+        "ci_lo": -0.02815543623476338,
+        "ci_hi": 0.04209028623553579,
+        "p_value": 0.6606
+      }
+    },
+    {
+      "label": "`azure_search`: hybrid_rrf vs bm25",
+      "metric": "recall_at_5",
+      "stats": {
+        "mean_diff": 0.041666666666666664,
+        "ci_lo": -0.027777777777777776,
+        "ci_hi": 0.1111111111111111,
+        "p_value": 0.4541
+      }
+    },
+    {
+      "label": "`azure_search`: hybrid_rrf vs vector",
+      "metric": "ndcg_at_5",
+      "stats": {
+        "mean_diff": 0.027791400526730514,
+        "ci_lo": -0.002814815411304597,
+        "ci_hi": 0.06563127802872885,
+        "p_value": 0.1461
+      }
+    },
+    {
+      "label": "`azure_search`: hybrid_rrf vs vector",
+      "metric": "recall_at_5",
+      "stats": {
+        "mean_diff": 0.041666666666666664,
+        "ci_lo": -0.027777777777777776,
+        "ci_hi": 0.1111111111111111,
+        "p_value": 0.4509
+      }
+    },
+    {
+      "label": "`cosmos_diskann`: hybrid_rrf vs bm25",
+      "metric": "ndcg_at_5",
+      "stats": {
+        "mean_diff": 0.045095352229946574,
+        "ci_lo": -0.0014109213218324982,
+        "ci_hi": 0.10252375173711184,
+        "p_value": 0.1045
+      }
+    },
+    {
+      "label": "`cosmos_diskann`: hybrid_rrf vs bm25",
+      "metric": "recall_at_5",
+      "stats": {
+        "mean_diff": 0.004629629629629632,
+        "ci_lo": -0.05555555555555555,
+        "ci_hi": 0.06481481481481483,
+        "p_value": 1.0
+      }
+    },
+    {
+      "label": "`cosmos_diskann`: hybrid_rrf vs vector",
+      "metric": "ndcg_at_5",
+      "stats": {
+        "mean_diff": 0.013061344191874063,
+        "ci_lo": -0.023296116503547838,
+        "ci_hi": 0.055877111279812555,
+        "p_value": 0.5406
+      }
+    },
+    {
+      "label": "`cosmos_diskann`: hybrid_rrf vs vector",
+      "metric": "recall_at_5",
+      "stats": {
+        "mean_diff": 0.0,
+        "ci_lo": -0.08333333333333333,
+        "ci_hi": 0.08333333333333333,
+        "p_value": 1.0
+      }
+    },
+    {
+      "label": "`cosmos_diskann` vs `azure_search` (hybrid_rrf)",
+      "metric": "ndcg_at_5",
+      "stats": {
+        "mean_diff": -0.014730056334856452,
+        "ci_lo": -0.03453246037907918,
+        "ci_hi": 0.0032678177747910834,
+        "p_value": 0.1493
+      }
+    },
+    {
+      "label": "`cosmos_diskann` vs `azure_search` (hybrid_rrf)",
+      "metric": "recall_at_5",
+      "stats": {
+        "mean_diff": -0.041666666666666664,
+        "ci_lo": -0.1111111111111111,
+        "ci_hi": 0.013888888888888888,
+        "p_value": 0.3768
+      }
+    },
+    {
+      "label": "`cosmos_diskann` vs `azure_search` (hybrid_rrf)",
+      "metric": "mrr_at_5",
+      "stats": {
+        "mean_diff": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0,
+        "p_value": 1.0
+      }
+    },
+    {
+      "label": "`cosmos_diskann` vs `azure_search` (hybrid_rrf)",
+      "metric": "latency_ms",
+      "stats": {
+        "mean_diff": 2190.7111111111103,
+        "ci_lo": 2172.5610555555554,
+        "ci_hi": 2213.7899999999995,
+        "p_value": 0.0
+      }
+    }
+  ]
+}
