@@ -186,6 +186,11 @@ class LLMGatewayService:
         except OpenAIError as exc:
             raise LLMUpstreamError(f"Upstream provider error: {exc.__class__.__name__}") from exc
 
+        if not hasattr(resp, "choices"):
+            raise LLMUpstreamError(
+                f"Upstream provider returned unexpected payload type: {type(resp).__name__}"
+            )
+
         text = (resp.choices[0].message.content or "") if resp.choices else ""
         usage = resp.usage
         in_tok = (

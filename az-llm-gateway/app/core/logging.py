@@ -38,6 +38,15 @@ def configure_logging_and_otel(settings: Settings) -> None:
     handler.setFormatter(JsonLogFormatter())
     root.handlers = [handler]
 
+    # Silence chatty Azure SDK HTTP/QuickPulse loggers to protect our 0.1 GB/day Log Analytics cap
+    for noisy_logger in (
+        "azure.core.pipeline.policies.http_logging_policy",
+        "azure.monitor.opentelemetry.exporter.export._base",
+        "azure.identity",
+        "httpx",
+    ):
+        logging.getLogger(noisy_logger).setLevel(logging.WARNING)
+
     if settings.applicationinsights_connection_string and not _OTEL_INITIALIZED:
         try:
             from azure.monitor.opentelemetry import configure_azure_monitor

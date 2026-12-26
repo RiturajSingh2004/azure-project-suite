@@ -150,3 +150,30 @@ def test_list_routes() -> None:
     assert len(data) == 2
     assert {item["route"] for item in data} == {"fast", "strong"}
     assert json.dumps(data)
+
+
+def test_malformed_upstream_payload_returns_502() -> None:
+    app = create_app(
+        Settings(
+            llm_provider="foundry",
+            foundry_endpoint="https://example.invalid/v1",
+            foundry_api_key="dummy",
+            safety_mode="off",
+            enable_fallback=False,
+        )
+    )
+
+    class _FakeCompletions:
+        async def create(self, **kwargs):
+            return "OK"
+
+    class _FakeChat:
+        completions = _FakeCompletions()
+
+    class _FakeClient:
+        chat = _FakeChat()
+
+    app.state.llm_service._client = _FakeClient()
+    client = TestClient(app)
+    resp = client.post("/v1/chat", json={"prompt": "test"})
+    assert resp.status_code == 502

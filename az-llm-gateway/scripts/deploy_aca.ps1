@@ -62,8 +62,8 @@ if (-not $exists) {
         --min-replicas 0 `
         --max-replicas 2 `
         --user-assigned $uami.id `
-        --secrets @secrets `
-        --env-vars @envVars `
+        --secrets $secrets `
+        --env-vars $envVars `
         --tags track=free project=f1-az-llm-gateway `
         --only-show-errors `
         --query "{name:name, fqdn:properties.configuration.ingress.fqdn, minReplicas:properties.template.scale.minReplicas, maxReplicas:properties.template.scale.maxReplicas}" -o table
@@ -72,7 +72,7 @@ if (-not $exists) {
     az containerapp secret set `
         --name $AppName `
         --resource-group $ResourceGroup `
-        --secrets @secrets `
+        --secrets $secrets `
         --only-show-errors | Out-Null
 
     az containerapp update `
@@ -81,7 +81,7 @@ if (-not $exists) {
         --image $Image `
         --min-replicas 0 `
         --max-replicas 2 `
-        --set-env-vars @envVars `
+        --set-env-vars $envVars `
         --only-show-errors `
         --query "{name:name, fqdn:properties.configuration.ingress.fqdn, latestRevision:properties.latestRevisionName}" -o table
 }
