@@ -19,22 +19,27 @@
    - Region locked: **`eastus2`** (verified via `microsoft-learn` MCP + live `az` CLI SKU checks: full Content Safety `F0`, ACA Consumption, Key Vault, Azure SQL Free, Cosmos DB Free, AI Search Free).
    - \$5/mo budget alert created in Azure Portal.
    - Both **`azure`** (`@azure/mcp`, `--read-only`, `--mode namespace`) and **`microsoft-learn`** (`https://learn.microsoft.com/api/mcp`) are verified live.
-5. **F1 Phase D — Free-Tier Foundations Provisioned & Verified via `azure` MCP:** [az-llm-gateway/scripts/setup_azure_free.ps1](az-llm-gateway/scripts/setup_azure_free.ps1)
-   - Resource Group: `rg-azsuite-free` (`eastus2`)
-   - Log Analytics: `law-azsuite-free` (`customerId: acdf8d43-eaff-49b4-8c78-3c0cfcfa9c51`, **`dailyQuotaGb: 0.1`**, 30-day retention)
-   - Application Insights: `appi-azsuite-free` (`appId: 2aeaad9c-276f-4017-819a-e8de1051ceb3`, workspace-based)
-   - User-Assigned Managed Identity: `uami-llm-gateway` (`clientId: b69d7aeb-10cc-4aaa-b124-e6cd662c1d84`, `principalId: 9b6542a5-a38d-4425-84d4-eab78d9cfe59`)
-   - Key Vault: `kv-azsuite-rs04` (RBAC-only; `Key Vault Secrets User` → UAMI, `Key Vault Secrets Officer` → operator; secrets `appinsights-conn` and `gateway-api-key` seeded)
-   - Azure AI Content Safety: `cs-azsuite-free` (`F0`, `https://cs-azsuite-free-rs04.cognitiveservices.azure.com/`, `Cognitive Services User` → UAMI)
-   - Container Apps Environment: `cae-azsuite-free` (Consumption, `thankfulground-1dae4c90.eastus2.azurecontainerapps.io`, linked to `law-azsuite-free`)
+5. **F1 (`az-llm-gateway`) Phases B, D, & E COMPLETE & Verified Live via `azure` MCP:**
+   - **GitHub Repo & CI/GHCR:** https://github.com/RiturajSingh2004/azure-project-suite (`.github/workflows/f1-build-push.yml` runs `ruff`, `pytest` **12 passed**, Docker build, container smoke test, and publishes public `ghcr.io/riturajsingh2004/az-llm-gateway:v1`, `:latest`, `:sha-9993ba7`).
+   - **Azure Foundations (`rg-azsuite-free`, `eastus2`):** [az-llm-gateway/scripts/setup_azure_free.ps1](az-llm-gateway/scripts/setup_azure_free.ps1)
+     - Log Analytics: `law-azsuite-free` (`customerId: acdf8d43-eaff-49b4-8c78-3c0cfcfa9c51`, **`dailyQuotaGb: 0.1`**, 30-day retention)
+     - Application Insights: `appi-azsuite-free` (`appId: 2aeaad9c-276f-4017-819a-e8de1051ceb3`, workspace-based)
+     - User-Assigned Managed Identity: `uami-llm-gateway` (`clientId: b69d7aeb-10cc-4aaa-b124-e6cd662c1d84`, `principalId: 9b6542a5-a38d-4425-84d4-eab78d9cfe59`)
+     - Key Vault: `kv-azsuite-rs04` (RBAC-only; `Key Vault Secrets User` → UAMI, `Key Vault Secrets Officer` → operator; secrets `appinsights-conn`, `gateway-api-key`, `github-models-token`)
+     - Azure AI Content Safety: `cs-azsuite-free` (`F0`, `https://cs-azsuite-free-rs04.cognitiveservices.azure.com/`, `Cognitive Services User` → UAMI, keyless Entra auth verified live)
+     - Container Apps Environment: `cae-azsuite-free` (Consumption, linked to `law-azsuite-free`)
+   - **Live Container App (`az-llm-gateway`):** [az-llm-gateway/scripts/deploy_aca.ps1](az-llm-gateway/scripts/deploy_aca.ps1)
+     - URL: `https://az-llm-gateway.thankfulground-1dae4c90.eastus2.azurecontainerapps.io`
+     - Scale: Consumption plan, **`minReplicas: 0`**, **`maxReplicas: 2`**, pinned to `ghcr.io/riturajsingh2004/az-llm-gateway:sha-9993ba7`
+     - Verified live: `401` API key guard, `/livez`, `/readyz`, `/v1/routes`, `POST /v1/chat`, SSE `POST /v1/chat/stream` (`ttft_ms=5`, `tpot_ms=5.265`), live keyless Content Safety `F0` (`safety_verdict=allow`), and KQL telemetry in both `ContainerAppConsoleLogs_CL` & `AppTraces` via `@azure/mcp`.
+     - **Important 2026 note:** GitHub Models (`models.github.ai`) was sunsetted on July 30, 2026; currently deployed with `LLM_PROVIDER=mock` + live Content Safety `F0` (can be pointed to any free OpenAI-compatible provider like Gemini AI Studio, Groq, OpenRouter, or Microsoft Foundry via `LLM_PROVIDER=foundry` + `FOUNDRY_ENDPOINT` + `FOUNDRY_API_KEY` with zero code changes).
 
 ---
 
 ## Exact Next Steps (Resume Here in `d:\azure-project-suite`)
 
-1. **F1 Phase B — Containerize & Push to GHCR (Free):**
-   - Build `az-llm-gateway/Dockerfile` from `d:\azure-project-suite`, verify locally, push `ghcr.io/riturajsingh2004/az-llm-gateway:v1` (either via local Docker Desktop or GitHub Actions).
-2. **Seed `github-models-token` in Key Vault (optional if testing `github_models` right away):**
-   - Run `az keyvault secret set --vault-name kv-azsuite-rs04 --name github-models-token --value "<PAT-with-models:read>"` directly in your terminal.
-3. **F1 Phase E — Deploy Container App & Query Telemetry via `azure` MCP:**
-   - Run `az-llm-gateway/scripts/deploy_aca.ps1 -Image ghcr.io/riturajsingh2004/az-llm-gateway:v1` (`minReplicas=0`, `maxReplicas=2`, Key Vault secret refs), smoke-test `/livez`, `/readyz`, `/v1/chat`, `/v1/chat/stream`, run KQL queries via `azure` MCP `monitor`, verify scale-to-zero, and record in `az-llm-gateway/docs/mcp-session-log.md`.
+1. **(Optional F1 polish — ~5 min):**
+   - Verify **scale-to-zero** (`az containerapp replica list -n az-llm-gateway -g rg-azsuite-free` after ~5 min idle → 0 replicas) and time one cold-start request in `az-llm-gateway/docs/mcp-session-log.md`.
+   - Optionally swap `LLM_PROVIDER=mock` → a live free OpenAI-compatible endpoint (e.g., Groq, Gemini OpenAI-compatible API, or Microsoft Foundry) via `FOUNDRY_ENDPOINT` + Key Vault `foundry-api-key`.
+2. **Start F2 (`az-sql-analyst`) — Guarded Text-to-SQL + Custom Read-Only SQL MCP Server:**
+   - Provision Always-Free **Azure SQL Database** (Serverless Gen5 in `eastus2`, limit behavior = **auto-pause until next month**), load public dataset + F1 `GatewayEvent` v1 table, build `sqlglot`-guarded Text-to-SQL + custom Streamable HTTP MCP server, and run statistical evals (bootstrap CIs + McNemar).
