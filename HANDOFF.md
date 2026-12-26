@@ -52,6 +52,14 @@
    - **Exact Stream-vs-Batch Reconciliation:** `540 == 540` on-time events (`0` drift) and `\$0.511522 == \$0.511522` (`\$0.000000` drift). Redpanda container torn down cleanly (`0` idle RAM).
    - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**3 passed, 0 warnings**).
    - **Diagrams:** Generated & visually verified 3 diagrams in [streamlab/docs/diagrams/](streamlab/docs/diagrams/) (`f4_cloud_icon_clusters`, `f4_bytebytego_flow`, `f4_streaming_pipeline`).
+8. **F5 (`lakehouse-router-ds`) — 100% COMPLETE, MLflow-Logged, Calibrated, Pareto-Verified, Databricks-Exported, & Diagrammed:**
+   - Plan & Report: [lakehouse-router-ds/plan.md](lakehouse-router-ds/plan.md), [lakehouse-router-ds/README.md](lakehouse-router-ds/README.md), [lakehouse-router-ds/docs/router_eval_report.md](lakehouse-router-ds/docs/router_eval_report.md).
+   - **Data & Models:** Anchored to `556` F4 Gold Parquet rows + `1,200` multi-domain prompts (`60/20/20` group split by `prompt_sha256`, zero leakage). Compared `logreg` (AUC `0.8363`, Brier `0.1566`, ECE `0.0715`), `lightgbm` (AUC `0.8287`, Brier `0.1589`, **ECE `0.0388`**), and `embedding_mlp` over 384-dim `bge-small-en-v1.5` (AUC `0.8357`, **Brier `0.1555`**, PR-AUC `0.7191`, ECE `0.0459`), all logged in local **MLflow 3.19** on `D:\`.
+   - **Cost-Quality Pareto & P2 Artifact:** LightGBM (Platt, $\tau^*=0.46$) retains **`95.1%` quality** (`88.3%` vs `92.9%` Always-Strong) at **`-44.4%` lower inference cost** (`\$1.06/1k` vs `\$1.91/1k`), exported to `models/calibrated_router.joblib` + [router_manifest.json](lakehouse-router-ds/models/router_manifest.json) for **P2**.
+   - **SHAP & DS Figures:** Top SHAP drivers (`constraint_count=1.273`, `prompt_chars=0.491`, `sentence_count=0.405`, `code_token_ratio=0.378`); rendered 3 high-DPI DS plots (`f5_calibration_reliability.png`, `f5_shap_importance.png`, `f5_pareto_frontier.png`).
+   - **Databricks Free Export Pack:** [f5_router_lakehouse_notebook.py](lakehouse-router-ds/databricks/f5_router_lakehouse_notebook.py), [lakeflow_medallion.sql](lakehouse-router-ds/databricks/lakeflow_medallion.sql), [sql_warehouse_queries.sql](lakehouse-router-ds/databricks/sql_warehouse_queries.sql).
+   - **Tests & Lint:** `uv run ruff check .` clean; `uv run pytest -v` (**2 passed**).
+   - **Diagrams:** Generated & visually verified 3 diagrams in [lakehouse-router-ds/docs/diagrams/](lakehouse-router-ds/docs/diagrams/) (`f5_cloud_icon_clusters`, `f5_bytebytego_flow`, `f5_ml_pipeline`).
 
 ---
 
@@ -65,6 +73,6 @@
 
 ## Exact Next Steps (Resume Here in `d:\azure-project-suite`)
 
-1. **Start F5 (`lakehouse-router-ds`) — Calibrated Cost-Sensitive LLM Routing Classifier + SHAP + Cost-Quality Pareto Frontier + Databricks Free Edition Export:**
-   - Consume F4's Gold Parquet (`streamlab/data/lakehouse/gold/router_training_features.parquet`) + structured prompt complexity benchmarks (`gsm8k`, `mbpp`, `sre_chat`, `rag_eval`).
-   - Train & compare **Logistic Regression vs. LightGBM vs. Embedding MLP**, apply **Platt / Isotonic probability calibration** (Brier score + ECE + reliability diagram), compute **SHAP feature importances**, derive the **cost-quality Pareto frontier** (optimizing `fast` vs `strong` routing thresholds), log experiments with **MLflow**, and export clean **Databricks Free Edition** notebooks + mandatory F5 diagrams.
+1. **Start F6 (`az-platform-iac`) — Final Free-Track Project: Bicep Platform IaC, GitHub Actions OIDC (`what-if`), Azure Policy Guardrails, Drift Detection, & Read-Only Ops Agent:**
+   - Codify F1–F3 Free-track infrastructure in modular **Bicep** (`infra/main.bicep` + modules for observability, security/KV, ACA, Azure SQL Free `AutoPause`, AI Search Free, Cosmos DB Free), validated with live `az bicep build` + live `az deployment group what-if` against `rg-azsuite-free`!
+   - Configure **GitHub Actions OIDC Federated Credential** workflow (`what-if` on PRs, zero stored Azure secrets) + **Azure Policy** free-tier/security guardrails + **weekly drift check** + **Read-Only Ops Agent** + Entra PIM ADR + mandatory F6 diagrams!

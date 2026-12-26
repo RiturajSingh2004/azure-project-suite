@@ -1,0 +1,44 @@
+{
+  "model_name": "lightgbm",
+  "calibration": "platt",
+  "threshold": 0.46,
+  "metrics": {
+    "roc_auc": 0.8287,
+    "pr_auc": 0.6985,
+    "brier": 0.1589,
+    "ece": 0.0388
+  },
+  "pareto_sweet_spot": {
+    "threshold": 0.46,
+    "quality": 0.8833,
+    "quality_retention_pct": 95.07,
+    "cost_per_1k_usd": 1.0634,
+    "cost_savings_pct": 44.42,
+    "strong_route_pct": 51.25,
+    "mean_latency_ms": 881.5
+  },
+  "top_shap_features": [
+    {
+      "feature": "constraint_count",
+      "mean_abs_shap": 1.2732
+    },
+    {
+      "feature": "prompt_chars",
+      "mean_abs_shap": 0.4906
+    },
+    {
+      "feature": "sentence_count",
+      "mean_abs_shap": 0.4054
+    },
+    {
+      "feature": "code_token_ratio",
+      "mean_abs_shap": 0.3783
+    },
+    {
+      "feature": "word_count",
+      "mean_abs_shap": 0.2914
+    }
+  ],
+  "f4_spine_rows_used_for_priors": 556,
+  "p2_serving_contract": "app.router_inference.CalibratedRouter.load('models/calibrated_router.joblib')"
+}

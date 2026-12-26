@@ -42,3 +42,7 @@ Thumbs.db
 
 # F4 streamlab local Redpanda WAL, checkpoints, and Delta/Parquet outputs on D:\
 streamlab/data/
+
+# F5 MLflow local runs and binary model weights on D:\
+lakehouse-router-ds/mlruns/
+lakehouse-router-ds/models/*.joblib
